@@ -36,8 +36,6 @@ Temprana**: una formación que me ayuda a explicar con claridad y a pensar siemp
 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · Ciclo Formativo de Grado Superior
 
 Titulación oficial para diseñar, programar y mantener aplicaciones de escritorio, móviles y web.
-Módulos principales: Programación, Bases de datos, Entornos de desarrollo, Desarrollo de interfaces,
-Programación multimedia y dispositivos móviles y Acceso a datos.
 
 ### Proyectos
 

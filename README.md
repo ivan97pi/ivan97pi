@@ -3,48 +3,49 @@
   <img src="./assets/cabecera-claro.svg" alt="Iván Bustamante · Técnico Superior en Desarrollo de Aplicaciones Multiplataforma" width="100%">
 </picture>
 
+<p>
+  <a href="https://ivan97pi.github.io"><img src="./assets/boton-portfolio.svg" alt="Visita mi portfolio: ivan97pi.github.io" height="44"></a>
+</p>
+
 ### Sobre mí
 
-Soy **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**. Me gusta construir aplicaciones completas
-y bien hechas: con una arquitectura clara, una interfaz cuidada, tests automáticos y documentación.
+Soy **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**. Desarrollo aplicaciones de
+**escritorio**, **móviles** y **web**, y me gusta que el software esté bien hecho de principio a fin:
+arquitectura clara, interfaz cuidada, tests automáticos y documentación.
 
-Actualmente amplío mi perfil hacia el **desarrollo web con Angular y TypeScript**, con proyectos reales como
-[GameZone](https://github.com/ivan97pi/WebGameZone).
-
-- **Formación:** CFGS en Desarrollo de Aplicaciones Multiplataforma.
-- **Ahora mismo:** Angular moderno (*signals*, componentes *standalone*), TypeScript y Node.js.
-- **Cómo trabajo:** código limpio y comentado, tests con Vitest e integración continua con GitHub Actions.
+- **Móvil:** aplicaciones Android con Java y Android Studio.
+- **Escritorio:** aplicaciones con .NET y Visual Basic.
+- **Web:** Angular y TypeScript, con servidores en Node.js.
 
 ### Tecnologías
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,ts,js,html,css,rxjs,nodejs,vitest,git,githubactions,vscode&theme=dark">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,rxjs,nodejs,vitest,git,githubactions,vscode&theme=light" alt="Angular, TypeScript, JavaScript, HTML, CSS, RxJS, Node.js, Vitest, Git, GitHub Actions y VS Code">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tecnologias-oscuro.svg">
+  <img src="./assets/tecnologias-claro.svg" alt="Lenguajes: Java, Visual Basic, TypeScript, JavaScript, HTML5 y CSS3. Plataformas y frameworks: Android, .NET, Angular, Node.js y RxJS. Herramientas: Android Studio, Visual Studio, VS Code, Git y GitHub." width="100%">
 </picture>
 
-### Proyecto destacado
+### Formación
 
-<a href="https://github.com/ivan97pi/WebGameZone">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/gamezone-oscuro.svg">
-    <img src="./assets/gamezone-claro.svg" alt="GameZone: web de videojuegos hecha con Angular 22. Ver repositorio" width="100%">
-  </picture>
-</a>
+**Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · Ciclo Formativo de Grado Superior
 
-<details>
-  <summary><b>Ver capturas de GameZone</b></summary>
-  <br>
-  <img src="https://raw.githubusercontent.com/ivan97pi/WebGameZone/main/docs/capturas/lanzamientos.png" alt="Lanzamientos con filtros por género, plataforma y año" width="100%">
-  <img src="https://raw.githubusercontent.com/ivan97pi/WebGameZone/main/docs/capturas/opiniones.png" alt="Ficha de un juego de la colección, con opiniones" width="100%">
-  <img src="https://raw.githubusercontent.com/ivan97pi/WebGameZone/main/docs/capturas/mis-juegos.png" alt="Colección con miniaturas y trofeos" width="100%">
-</details>
+Titulación oficial para diseñar, programar y mantener aplicaciones de escritorio, móviles y web.
+Módulos principales: Programación, Bases de datos, Entornos de desarrollo, Desarrollo de interfaces,
+Programación multimedia y dispositivos móviles y Acceso a datos.
 
-<!--
+### Proyectos
+
+- **[GameZone](https://github.com/ivan97pi/WebGameZone)** · Web para descubrir lanzamientos de videojuegos y organizar una
+  colección personal, con datos de la API de RAWG, servidor propio en Node.js, 230 tests y comprobación automática con
+  GitHub Actions. *Angular 22 · TypeScript · RxJS · Node.js*
+
 ### Contacto
 
-Cuando quieras enseñar tu contacto, rellena estas líneas y borra la primera y la última
-línea de este bloque (las que abren y cierran el comentario):
-
-- LinkedIn: https://www.linkedin.com/in/tu-usuario
+- Portfolio: **[ivan97pi.github.io](https://ivan97pi.github.io)**
+- GitHub: **[@ivan97pi](https://github.com/ivan97pi)**
+<!--
+  Cuando quieras, añade aquí tu correo o tu LinkedIn (borra esta línea y la última del bloque):
 - Correo: tu-correo@ejemplo.com
+- LinkedIn: https://www.linkedin.com/in/tu-usuario
 -->
+
+<sub>Iconos de tecnologías: [Devicon](https://devicon.dev) (MIT). Los logotipos son marcas de sus respectivos propietarios.</sub>

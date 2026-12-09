@@ -33,7 +33,7 @@ Temprana**: una formación que me ayuda a explicar con claridad y a pensar siemp
 
 **Máster en Necesidades Educativas Especiales y Atención Temprana** · Universidad Internacional de Valencia (VIU)
 
-**Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · Ciclo Formativo de Grado Superior
+**Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · Ciclo Formativo de Grado Superior · IES Augusto González de Linares
 
 Titulación oficial para diseñar, programar y mantener aplicaciones de escritorio, móviles y web.
 

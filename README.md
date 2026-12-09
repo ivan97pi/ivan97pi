@@ -29,15 +29,15 @@ Temprana**: una formación que me ayuda a explicar con claridad y a pensar siemp
 
 ### Formación
 
+**Maestro de Educación Primaria** · Grado en Magisterio de Educación Primaria · Universidad de Cantabria (UC)
+
+**Máster en Necesidades Educativas Especiales y Atención Temprana** · Universidad Internacional de Valencia (VIU)
+
 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · Ciclo Formativo de Grado Superior
 
 Titulación oficial para diseñar, programar y mantener aplicaciones de escritorio, móviles y web.
 Módulos principales: Programación, Bases de datos, Entornos de desarrollo, Desarrollo de interfaces,
 Programación multimedia y dispositivos móviles y Acceso a datos.
-
-**Máster en Necesidades Educativas Especiales y Atención Temprana** · Universidad Internacional de Valencia (VIU)
-
-**Maestro de Educación Primaria** · Grado en Magisterio de Educación Primaria · Universidad de Cantabria (UC)
 
 ### Proyectos
 
